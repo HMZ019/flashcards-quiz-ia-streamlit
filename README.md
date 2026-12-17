@@ -1,4 +1,4 @@
-# Flashcards e Quiz com IA
+# Flashcards e Quiz com IA (versão Streamlit)
 
 Gera flashcards e questões de múltipla escolha a partir de um texto ou PDF, usando o Gemini. A resposta da IA vem em JSON, é validada com Pydantic e pode ser exportada em JSON e CSV.
 
@@ -24,8 +24,8 @@ Python, google-genai, Pydantic, pypdf, python-dotenv e Streamlit.
 Precisa de Python 3.11 ou mais novo (testado no 3.14) e de uma chave grátis do [Google AI Studio](https://aistudio.google.com/apikey).
 
 ```powershell
-git clone https://github.com/HMZ019/flashcards-quiz-ia.git
-cd flashcards-quiz-ia
+git clone https://github.com/HMZ019/flashcards-quiz-ia-streamlit.git
+cd flashcards-quiz-ia-streamlit
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -r requirements.txt
 copy .env.example .env
